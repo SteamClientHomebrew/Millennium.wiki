@@ -1,3 +1,5 @@
+## Introduction
+
 Welcome to the Millennium! Feel free to edit and contribute!
 
 New to Millennium? Check out the Getting Started guide.
@@ -12,12 +14,11 @@ New to Millennium? Check out the Getting Started guide.
 
 - [FAQ (Frequently Asked Questions)](https://github.com/SteamClientHomebrew/Millennium/wiki/Frequently-Asked-Questions)
 - [Home page README](https://github.com/SteamClientHomebrew/Millennium/blob/main/README.md)
-- Getting Started
-- Funding and Sponsors
+- [Getting Started](https://github.com/SteamClientHomebrew/Millennium/wiki/Getting-Started)
 
 ### End User Guides
-- Installation
-- Uninstalling
+- [Installation](https://github.com/SteamClientHomebrew/Millennium/wiki/Getting-Started#installation)
+- [Uninstalling](https://github.com/SteamClientHomebrew/Millennium/wiki/Getting-Started#uninstalling)
 
 ### Developers
 - [Getting Started](https://github.com/SteamClientHomebrew/Themes)
