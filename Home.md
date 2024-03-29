@@ -17,4 +17,5 @@ New to Millennium? Check out the Getting Started guide.
 - Uninstalling
 
 ### Developers
-- You can get started making themes from this [template repository](https://github.com/SteamClientHomebrew/Themes). The README provides further instructions on how to get started
+- [Getting Started](https://github.com/SteamClientHomebrew/Themes)
+- [General Documentation](https://github.com/SteamClientHomebrew/Millennium/wiki/Creating-Themes)
