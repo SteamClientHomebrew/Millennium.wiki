@@ -5,6 +5,9 @@ New to Millennium? Check out the Getting Started guide.
 
 ## General 
 
+### About
+- [About Millennium](https://github.com/SteamClientHomebrew/Millennium/wiki/About)
+
 ### General Documentation
 
 - [FAQ (Frequently Asked Questions)](https://github.com/SteamClientHomebrew/Millennium/wiki/Frequently-Asked-Questions)
