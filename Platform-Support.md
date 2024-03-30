@@ -1,0 +1,25 @@
+## Windows 10 and higher
+
+Millennium is intended, and is fully functioning on the Windows operating system. Development is focused on Windows.
+
+## Linux
+
+Millennium currently *does* support Linux, but its not in a place where it can be recommended by us as its still in heavy development
+You can test this preview version by building Millennium from source. 
+
+### Tested Distrobutions
+- Ubuntu Jammy 
+- Arch 
+- openSUSE
+
+## Building from source
+
+This guide is not perfect, and only provides a baseline guide on how to build. 
+```ps
+git clone --recursive https://github.com/SteamClientHomebrew/Millennium.git
+cd Millennium
+
+cmake -B build
+cd build
+make
+```
