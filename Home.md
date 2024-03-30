@@ -26,4 +26,4 @@ New to Millennium? Check out the Getting Started guide.
 
 ### Platform Support
 - Windows 10 and higher
-- Linux - Learn More...
+- Linux - [Learn More...](https://github.com/SteamClientHomebrew/Millennium/wiki/Platform-Support)
