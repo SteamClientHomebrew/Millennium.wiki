@@ -1,6 +1,6 @@
-## Windows 10 and higher
+## Windows
 
-Millennium is intended, and is fully functioning on the Windows operating system. Development is focused on Windows.
+Millennium is intended, and is fully functioning on the Windows 10 (and greater) operating system. Development is focused on Windows.
 
 ## Linux
 
