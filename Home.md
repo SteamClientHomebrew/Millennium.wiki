@@ -23,6 +23,7 @@ New to Millennium? Check out the Getting Started guide.
 ### Developers
 - [Getting Started](https://github.com/SteamClientHomebrew/Themes)
 - [General Documentation](https://github.com/SteamClientHomebrew/Millennium/wiki/Creating-Themes)
+- [Publishing](https://github.com/SteamClientHomebrew/Millennium/wiki/Publishing-Themes)
 
 ### Platform Support
 - Windows 10 and higher
