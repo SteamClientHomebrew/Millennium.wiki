@@ -3,7 +3,7 @@
 Welcome to the Millennium! Feel free to edit and contribute!
 
 New to Millennium? Check out the Getting Started guide.
-Test edit
+
 
 ## General 
 
