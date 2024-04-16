@@ -4,7 +4,7 @@ No, in short, you will not get banned for using Millennium as it doesn't violate
 
 ### Is Millennium against the Steam® Terms of Service (ToS)?
 
-No, Millennium by itself does not alter Steam® in a manor that grants persons an unfair advantage, as well as it does not alter the intended operations of the service.
+No, Millennium alone does not modify Steam® in a way that gives individuals an unfair advantage, nor does it change the intended function of the service.
 
 > Your license to the Services is expressly conditioned on your agreement not to do any of the following (the “Prohibitions”):
 > Create, develop, modify, distribute, or use any unauthorized software programs to gain any advantage or alter the intended operation of the Services;
