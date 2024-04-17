@@ -49,3 +49,8 @@ New to Millennium? Check out the Getting Started guide.
 
 - #### Entry Point Not Found Error. 
   Windows 7 & 8.1 are no longer supported please update to windows 10 or 11
+
+- #### Java Script Error
+  Install the Millennium Binaries manually you can get them [here](https://github.com/ShadowMonster99/millennium-steam-binaries/releases) download both files and copy them to this directory/folder
+
+  `C:\Program Files (x86)\Steam`
