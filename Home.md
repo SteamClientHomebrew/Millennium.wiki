@@ -41,12 +41,6 @@ New to Millennium? Check out the Getting Started guide.
 
   `C:\Program Files (x86)\Steam`
 
-- #### Installed, but not showing in Settings: 
-  Please make sure you are not on any Beta branches of steam; this includes the Steam Beta Update & 
-  Steam Families Beta. you can find out more [here](https://github.com/SteamClientHomebrew/Millennium#you-must-use-steam-stable-until-further-notice) 
-  
-  (**this notice will be removed after Millenniums next update**)
-
 - #### Entry Point Not Found Error. 
   Windows 7 & 8.1 are no longer supported please update to windows 10 or 11
 
