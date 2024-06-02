@@ -7,6 +7,16 @@ Millennium is intended, and is fully functioning on the Windows 10 (and greater)
 Millennium currently *does* support Linux, but its not in a place where it can be recommended by us as its still in heavy development
 You can test this preview version by building Millennium from source. 
 
+### Dependencies
+- brotli
+- curl
+- libevent
+- libiconv
+- libssh2
+- libunistring
+- openssl
+- zlib
+
 ### Tested Distrobutions
 - Ubuntu Jammy 
 - Arch 
@@ -18,6 +28,7 @@ This guide is not perfect, and only provides a baseline guide on how to build.
 ```ps
 git clone --recursive https://github.com/SteamClientHomebrew/Millennium.git
 cd Millennium
+git checkout dev
 
 cmake -B build
 cd build
