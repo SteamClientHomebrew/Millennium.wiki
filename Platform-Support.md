@@ -11,6 +11,7 @@ You can test this preview version by building Millennium from source.
 - brotli
 - curl
 - libevent
+- libgit2
 - libiconv
 - libssh2
 - libunistring
