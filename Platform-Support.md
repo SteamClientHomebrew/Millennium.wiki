@@ -9,6 +9,7 @@ You can test this preview version by building Millennium from source.
 
 ### Dependencies
 - brotli
+- cpr
 - curl
 - libevent
 - libgit2
@@ -16,6 +17,7 @@ You can test this preview version by building Millennium from source.
 - libssh2
 - libunistring
 - openssl
+- python
 - zlib
 
 ### Tested Distrobutions
