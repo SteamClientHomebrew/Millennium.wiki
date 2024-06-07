@@ -32,6 +32,7 @@ This guide is not perfect, and only provides a baseline guide on how to build.
 git clone --recursive https://github.com/SteamClientHomebrew/Millennium.git
 cd Millennium
 git checkout dev
+git checkout 55194c4b
 
 cmake -B build
 cd build
