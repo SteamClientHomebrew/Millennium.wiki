@@ -18,7 +18,7 @@ Here's an example `skin.json` and we will dive into the specific's shortly
 
 ## Index of property nodes
 - `Steam-WebKit` (**Optional**): relative path to CSS file, styles Steam store, community, etc.
-- `UseDefaultPatches` (**Optional**): tells Millennium to use a predefined schema of `Patches` for less clutter in your json. see more [here](/#default-patches)
+- `UseDefaultPatches` (**Optional**): tells Millennium to use a predefined schema of `Patches` for less clutter in your json. see more [here](#default-patches)
 - `author` (**Optional**): shows end-users who made the theme. Can be multiple words/developers/keywords.
 - `description` (**Optional**): a description for your theme. 
 - `name` (**Required**): a plain text name for your theme
